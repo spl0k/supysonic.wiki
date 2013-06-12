@@ -16,13 +16,13 @@
   <tr>	<td>getSong</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getVideos</td>	<td>Done</td>	<td>Actually returns an error as video support is not planned</td></tr>
 
-  <tr><th rowspan="7">Album/song lists</th>	<td>getAlbumList</td>	<td><strong>Partial</strong></td>	<td>Missing <em>highest</em> and <em>starred</em></td></tr>
-  <tr>	<td>getAlbumList2</td>	<td><strong>Partial</strong></td>	<td>Missing <em>starred</em></td></tr>
+  <tr><th rowspan="7">Album/song lists</th>	<td>getAlbumList</td>	<td><strong>Partial</strong></td>	<td>Missing <em>highest</em></td></tr>
+  <tr>	<td>getAlbumList2</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getRandomSongs</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getSongsByGenre</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
   <tr>	<td>getNowPlaying</td>	<td><strong>Partial</strong></td>	<td>Currently only supports SQLite</td></tr>
-  <tr>	<td>getStarred</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>getStarred2</td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr>	<td>getStarred</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>getStarred2</td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="3">Searching</th>	<td>search</td>	<td><strong>TODO</strong></td>	<td></td></tr>
   <tr>	<td>search2</td>	<td><strong>TODO</strong></td>	<td></td></tr>
@@ -41,8 +41,8 @@
   <tr>	<td>getLyrics</td>	<td><strong>TODO</strong></td>	<td>Might use third-party website providing an API</td></tr>
   <tr>	<td>getAvatar</td>	<td><strong>TODO</strong></td>	<td>Not that useful for a streaming server, but whatever</td></tr>
 
-  <tr><th rowspan="4">Media annotation</th>	<td>star</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>unstar</td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr><th rowspan="4">Media annotation</th>	<td>star</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>unstar</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>setRating</td>	<td><strong>TODO</strong></td>	<td></td></tr>
   <tr>	<td>scrobble</td>	<td>Done</td>	<td></td></tr>
 
