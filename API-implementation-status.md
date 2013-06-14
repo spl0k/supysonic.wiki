@@ -16,7 +16,7 @@
   <tr>	<td>getSong</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getVideos</td>	<td>Done</td>	<td>Actually returns an error as video support is not planned</td></tr>
 
-  <tr><th rowspan="7">Album/song lists</th>	<td>getAlbumList</td>	<td><strong>Partial</strong></td>	<td>Missing <em>highest</em></td></tr>
+  <tr><th rowspan="7">Album/song lists</th>	<td>getAlbumList</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getAlbumList2</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getRandomSongs</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getSongsByGenre</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
@@ -43,7 +43,7 @@
 
   <tr><th rowspan="4">Media annotation</th>	<td>star</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>unstar</td>	<td>Done</td>	<td></td></tr>
-  <tr>	<td>setRating</td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr>	<td>setRating</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>scrobble</td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="4">Sharing</th>	<td>getShares</td>	<td><strong>TODO</strong></td>	<td rowspan="4">Need to look how this works on the official Subsonic server</td></tr>
@@ -62,8 +62,8 @@
 
   <tr><th>Internet radio</th>	<td>getInternetRadioStations </td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
 
-  <tr><th rowspan="2">Chat</th>	<td>getChatMessages</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>addChatMessage </td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr><th rowspan="2">Chat</th>	<td>getChatMessages</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>addChatMessage </td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="5">User management</th>	<td>getUser</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getUsers</td>	<td><strong>TODO</strong></td>	<td></td></tr>
