@@ -66,10 +66,10 @@
   <tr>	<td>addChatMessage </td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="5">User management</th>	<td>getUser</td>	<td>Done</td>	<td></td></tr>
-  <tr>	<td>getUsers</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>createUser</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>deleteUser</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>changePassword </td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr>	<td>getUsers</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>createUser</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>deleteUser</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>changePassword </td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="3">Bookmarks</th>	<td>getBookmarks</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
   <tr>	<td>createBookmark</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
