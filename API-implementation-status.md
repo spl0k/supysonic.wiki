@@ -24,9 +24,9 @@
   <tr>	<td>getStarred</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getStarred2</td>	<td>Done</td>	<td></td></tr>
 
-  <tr><th rowspan="3">Searching</th>	<td>search</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>search2</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>search3</td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr><th rowspan="3">Searching</th>	<td>search</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>search2</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>search3</td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="5">Playlists</th>	<td>getPlaylists</td>	<td><strong>TODO</strong></td>	<td></td></tr>
   <tr>	<td>getPlaylist</td>	<td><strong>TODO</strong></td>	<td></td></tr>
