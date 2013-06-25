@@ -28,15 +28,15 @@
   <tr>	<td>search2</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>search3</td>	<td>Done</td>	<td></td></tr>
 
-  <tr><th rowspan="5">Playlists</th>	<td>getPlaylists</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>getPlaylist</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>createPlaylist</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>updatePlaylist</td>	<td><strong>TODO</strong></td>	<td></td></tr>
-  <tr>	<td>deletePlaylist</td>	<td><strong>TODO</strong></td>	<td></td></tr>
+  <tr><th rowspan="5">Playlists</th>	<td>getPlaylists</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>getPlaylist</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>createPlaylist</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>updatePlaylist</td>	<td>Done</td>	<td></td></tr>
+  <tr>	<td>deletePlaylist</td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="6">Media retrieval</th>	<td>stream</td>	<td><strong>Partial</strong></td>	<td>Missing transcoding, etc.</td></tr>
   <tr>	<td>download</td>	<td>Done</td>	<td></td></tr>
-  <tr>	<td>hls</td>	<td>N/A</td>	<td>I need more info to know where it's used</td></tr>
+  <tr>	<td>hls</td>	<td>N/A</td>	<td>Video related stuff, not planned</td></tr>
   <tr>	<td>getCoverArt</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getLyrics</td>	<td><strong>TODO</strong></td>	<td>Might use third-party website providing an API</td></tr>
   <tr>	<td>getAvatar</td>	<td><strong>TODO</strong></td>	<td>Not that useful for a streaming server, but whatever</td></tr>
