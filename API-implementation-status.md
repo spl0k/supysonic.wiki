@@ -4,7 +4,7 @@
   <tr><th>Module</th><th>API call</th><th>Status</th><th>Comments</th></tr>
 
   <tr><th rowspan="2">System</th>	<td>ping</td>	<td style="background-color: green">Done</td>	<td></td></tr>
-  <tr>	<td>getLicense</td>	<td>Done</td>	<td>Return we don't have a valid license, but we don't do licensing here ;)</td></tr>
+  <tr>	<td>getLicense</td>	<td>Done</td>	<td></td></tr>
 
   <tr><th rowspan="9">Browsing</th>	<td>getMusicFolders</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getIndexes</td>	<td>Done</td>	<td></td></tr>
@@ -20,7 +20,7 @@
   <tr>	<td>getAlbumList2</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getRandomSongs</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getSongsByGenre</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
-  <tr>	<td>getNowPlaying</td>	<td><strong>Partial</strong></td>	<td>Currently only supports SQLite</td></tr>
+  <tr>	<td>getNowPlaying</td>	<td>Done</td>	<td>Code is DBMS specific. Tested on SQLite, MySQL and PostgreSQL</td></tr>
   <tr>	<td>getStarred</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getStarred2</td>	<td>Done</td>	<td></td></tr>
 
