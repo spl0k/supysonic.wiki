@@ -34,7 +34,7 @@
   <tr>	<td>updatePlaylist</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>deletePlaylist</td>	<td>Done</td>	<td></td></tr>
 
-  <tr><th rowspan="6">Media retrieval</th>	<td>stream</td>	<td><strong>Partial</strong></td>	<td>Missing transcoding, etc.</td></tr>
+  <tr><th rowspan="6">Media retrieval</th>	<td>stream</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>download</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>hls</td>	<td>N/A</td>	<td>Video related stuff, not planned</td></tr>
   <tr>	<td>getCoverArt</td>	<td>Done</td>	<td></td></tr>
