@@ -38,7 +38,7 @@
   <tr>	<td>download</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>hls</td>	<td>N/A</td>	<td>Video related stuff, not planned</td></tr>
   <tr>	<td>getCoverArt</td>	<td>Done</td>	<td></td></tr>
-  <tr>	<td>getLyrics</td>	<td><strong>TODO</strong></td>	<td>Might use third-party website providing an API</td></tr>
+  <tr>	<td>getLyrics</td>	<td>Done</td>	<td>Use either text files or ChartLyrics API</td></tr>
   <tr>	<td>getAvatar</td>	<td><strong>TODO</strong></td>	<td>Not that useful for a streaming server, but whatever</td></tr>
 
   <tr><th rowspan="4">Media annotation</th>	<td>star</td>	<td>Done</td>	<td></td></tr>
