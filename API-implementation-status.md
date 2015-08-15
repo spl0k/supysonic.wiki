@@ -20,7 +20,7 @@
   <tr>	<td>getAlbumList2</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getRandomSongs</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getSongsByGenre</td>	<td>N/A</td>	<td>From API v1.9.0</td></tr>
-  <tr>	<td>getNowPlaying</td>	<td>Done</td>	<td>Code is DBMS specific. Tested on SQLite, MySQL and PostgreSQL</td></tr>
+  <tr>	<td>getNowPlaying</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getStarred</td>	<td>Done</td>	<td></td></tr>
   <tr>	<td>getStarred2</td>	<td>Done</td>	<td></td></tr>
 
